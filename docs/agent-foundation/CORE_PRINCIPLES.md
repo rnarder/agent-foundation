@@ -9,6 +9,7 @@ Verify: no cron, heartbeat or periodic loop calls a model for deterministic work
 ## 360 overview before important changes
 For: not breaking what already works when touching architecture, config, routing or automations.
 - before changing: current state, constraints, options and tradeoffs
+- ask the human in rounds: every question whose prerequisites are settled goes in one numbered round, each with a recommended answer worded so a plain "yes" accepts it; look facts up yourself and ask only decisions; act on an open decision only after confirmation (adapted from Matt Pocock's `grilling` skill, github.com/mattpocock/skills, MIT)
 Verify: the change records what was there before and why the option was chosen.
 
 ## Research until applied

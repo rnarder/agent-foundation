@@ -10,5 +10,6 @@ Adoption: read each doc, adopt the improvements that fit your environment and ch
 - `SUBAGENT_POLICY.md` — when to delegate, runtime, capabilities and cost
 - `ROUTING_AND_ISOLATION.md` — explicit isolation, per-topic continuity
 - `HOUSEKEEPING.md` — watchdog, system update watcher, self-healing workarounds, drift detection, restore (always-on servers)
-- `ERROR_LEARNING.md` — incident RCA
+- `ERROR_LEARNING.md` — incident RCA, probe-first diagnosis
+- `WRITING_FOR_AGENTS.md` — load budgets, pointers, completion criteria, pruning, mechanical rules as checks
 - `IMPROVEMENT.md` — from idea to durable improvement

@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.5.0 — 2026-11-29
+- Add `WRITING_FOR_AGENTS.md`: always-loaded versus on-demand budgets, pointer wording, completion criteria, pruning of duplicates and no-ops, and mechanical rules as deterministic checks.
+- Add probe-first diagnosis to `ERROR_LEARNING.md`: a red-capable probe before hypotheses, ranked falsifiable hypotheses, prevention by failure type.
+- Add round-based questioning with recommended answers to the 360 overview in `CORE_PRINCIPLES.md`.
+- Ideas adapted from github.com/mattpocock/skills (MIT).
+
 ## v3.4.2 — 2026-11-09
 - Add reproducible comparisons with predefined criteria, preserved evidence, and separate assessment of answers versus execution.
 - Require explicit verification limits: what is checked, what is not, why, and the next concrete check.
