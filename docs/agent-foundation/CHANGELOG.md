@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.5.1 — 2026-11-29
+- Add the verification ladder to `VERIFICATION.md`: real outcome, caller-facing behavior, state readback, reasoning only; confirm the old failure is gone when replacing a path; label claims Confirmed / Likely / Not yet verified.
+
 ## v3.5.0 — 2026-11-29
 - Add `WRITING_FOR_AGENTS.md`: always-loaded versus on-demand budgets, pointer wording, completion criteria, pruning of duplicates and no-ops, and mechanical rules as deterministic checks.
 - Add probe-first diagnosis to `ERROR_LEARNING.md`: a red-capable probe before hypotheses, ranked falsifiable hypotheses, prevention by failure type.

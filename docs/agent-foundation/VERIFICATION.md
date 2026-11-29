@@ -44,3 +44,10 @@ For: reporting incomplete or unavailable verification accurately.
 - Perform available checks within the authorized scope before declaring a blocker.
 - Keep partial checks distinct from end-to-end verification. Never present an attempted action, prepared artifact, or intermediate success as a verified final outcome.
 Verify: every completion claim is supported by observed evidence; any remaining verification gap has an explicit reason and next check.
+
+## Verification ladder
+For: choosing how strong a completion claim can be.
+- Prefer, in order: real outcome observed → behavior run at the caller-facing seam → state/config readback → reasoning only. Below the second rung, say so.
+- When replacing a broken path, also verify the old failure is gone (old cron disabled, duplicate no longer sent).
+- Report as Confirmed / Likely / Not yet verified, naming the real event still needed to close the loop.
+Verify: the claim's confidence label matches the strongest rung actually reached.
